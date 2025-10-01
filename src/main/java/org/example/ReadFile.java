@@ -14,11 +14,11 @@ public class ReadFile {
             String line;
             String paragraph;
             while ((line = reader.readLine()) != null) {
-                if(line.trim().isEmpty()){
+                if(line.trim().isEmpty()){ // Checks if the line is empty to decide the end of the paragaph
                     paragraphs.add(paragraph);
                 }
                 else {
-                    paragraph = line + "\n";
+                    paragraph = line + "\n"; // adds each line to paragraph while line isn't empty
                 }
             }
             return true;
